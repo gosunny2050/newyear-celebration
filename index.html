@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎊 新年快乐 - 新年庆祝</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 烟花画布 -->
+    <canvas id="fireworks"></canvas>
+    
+    <!-- 主内容区 -->
+    <div class="container">
+        <div class="lantern lantern-left"></div>
+        <div class="lantern lantern-right"></div>
+        
+        <div class="content">
+            <h1 class="title">
+                <span class="year">2026</span>
+                <br>
+                <span class="greeting">新年快乐</span>
+            </h1>
+            
+            <div class="zodiac">
+                <span class="zodiac-icon">🐎</span>
+                <span class="zodiac-text">马年大吉</span>
+            </div>
+            
+            <div class="blessings">
+                <p class="blessing-item">✨ 万事如意 ✨</p>
+                <p class="blessing-item">🧧 恭喜发财 🧧</p>
+                <p class="blessing-item">🏮 阖家幸福 🏮</p>
+                <p class="blessing-item">💪 身体健康 💪</p>
+            </div>
+            
+            <div class="countdown">
+                <h3>距离下一个新年还有</h3>
+                <div class="countdown-timer" id="countdown">
+                    <div class="time-box">
+                        <span id="days">00</span>
+                        <small>天</small>
+                    </div>
+                    <div class="time-box">
+                        <span id="hours">00</span>
+                        <small>时</small>
+                    </div>
+                    <div class="time-box">
+                        <span id="minutes">00</span>
+                        <small>分</small>
+                    </div>
+                    <div class="time-box">
+                        <span id="seconds">00</span>
+                        <small>秒</small>
+                    </div>
+                </div>
+            </div>
+            
+            <button class="celebrate-btn" onclick="celebrate()">
+                🎉 点击庆祝 🎉
+            </button>
+        </div>
+        
+        <div class="decorations">
+            <div class="coin coin-1">💰</div>
+            <div class="coin coin-2">💰</div>
+            <div class="coin coin-3">💰</div>
+            <div class="flower flower-1">🌸</div>
+            <div class="flower flower-2">🌺</div>
+        </div>
+    </div>
+    
+    <!-- 背景音乐控制 -->
+    <div class="music-control" onclick="toggleMusic()">
+        <span id="music-icon">🔇</span>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
